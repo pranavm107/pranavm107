@@ -1,223 +1,259 @@
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080B1A,30:172554,65:4F46E5,100:06B6D4&text=PRANAV%20AGNEESH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn&stroke=6366F1&strokeWidth=1" width="100%"/> </p>
 
+<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Building+Intelligent+AI+Applications;Engineering+Real-World+Software+Products;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+Ideas+Into+Working+Products"/> </p>
 
-<p align="center">
+<p align="center">   <a href="https://www.pranavagneesh.dev">     <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>   </a>   <a href="https://github.com/pranavm107">     <img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white"/>   </a>   <a href="https://linkedin.com/in/pranav-agneesh">     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>   </a>   <a href="mailto:pranavagneeshm@gmail.com">     <img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>   </a> </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:00C2FF,100:7F5AF0&section=header&text=Pranav%20Agneesh&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20•%20Machine%20Learning%20Engineer%20•%20Software%20Developer&descAlignY=58"/>
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:06B6D4,50:6366F1,100:8B5CF6" width="85%"/> </p>
 
+<table> <tr> <td width="62%" valign="middle">
+
+<h2>Engineering Intelligent Products</h2>
+
+<p> AI & Machine Learning Engineer focused on building intelligent software products, developing scalable applications, and integrating AI into practical solutions. </p>
+
+<p> My work spans Generative AI, backend engineering, full-stack development, and production-oriented application development. I enjoy taking products from architecture and implementation to deployment. </p>
+
+<h3>CORE SPECIALIZATIONS</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-0891B2?style=for-the-badge"/>
 </p>
-<br><br>
+<p>
+<img src="https://img.shields.io/badge/AI_Agents-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Full_Stack-2563EB?style=for-the-badge&logo=react&logoColor=white"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Backend_Engineering-0D9488?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API_Development-EA580C?style=for-the-badge"/>
+</p>
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-00C2FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-FF4B4B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Software%20Developer-00C853?style=for-the-badge"/>
+<br/>
 
-<br><br>
-
-<a href="https://github.com/pranav107">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/pranav-agneesh">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:pranavagneeshm@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-</div>
-
-# 💫 About Me
-
-I build intelligent software by combining Artificial Intelligence, Machine Learning, and modern software engineering. I enjoy developing scalable applications, designing efficient backend systems, and transforming real-world problems into practical, production-ready solutions.
-
-Currently focused on:
-
-- 🤖 Building AI-powered applications
-- 🧠 Machine Learning & Predictive Analytics
-- ⚡ REST APIs & Backend Development
-- 🌐 Full-Stack Web Development
-- 🚀 Exploring LLMs, AI Agents, and Modern AI Workflows
-- 📈 Continuously improving software engineering skills
-
----
-
-# ⚙️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,fastapi,spring,nodejs,postgres,mysql,git,github,docker,linux,vscode,tensorflow,pytorch,opencv&perline=9"/>
-
-</div>
-
----
-
-## 🧩 Core Technologies
-
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | Python, Java, JavaScript, TypeScript, SQL |
-| **AI & ML** | Scikit-Learn, TensorFlow, Keras, OpenCV, Pandas, NumPy |
-| **Frontend** | React, HTML5, CSS3, Tailwind CSS |
-| **Backend** | FastAPI, Spring Boot, REST APIs |
-| **Database** | PostgreSQL, MySQL |
-| **Tools** | Git, GitHub, Docker, VS Code, IntelliJ IDEA, Postman |
-
----
-
-# 🚀 Featured Projects
-
-<table>
-<tr>
-
-<td width="50%">
-
-### 🤖 AI Mock Interview Platform
-
-AI-powered interview platform with resume analysis, mock interviews, and AI-based performance feedback.
+<a href="https://www.pranavagneesh.dev"> <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/> </a>
 
 </td>
 
-<td width="50%">
+<td width="38%" valign="middle">
 
-### 📊 Credit Scoring Prediction
+<h3 align="center">ENGINEERING FOCUS</h3>
 
-Machine Learning model for predicting customer creditworthiness using feature engineering.
+<p> <img src="https://img.shields.io/badge/01_AI_ENGINEERING-7C3AED?style=for-the-badge&logo=openai&logoColor=white"/> </p> <p><sub>LLMs · RAG · AI Agents</sub></p>
+
+<p> <img src="https://img.shields.io/badge/02_PRODUCT_ENGINEERING-2563EB?style=for-the-badge&logo=react&logoColor=white"/> </p> <p><sub>Architecture · Full Stack</sub></p>
+
+<p> <img src="https://img.shields.io/badge/03_BACKEND_SYSTEMS-0891B2?style=for-the-badge&logo=fastapi&logoColor=white"/> </p> <p><sub>APIs · Databases · Services</sub></p>
+
+<p>
+<img src="https://img.shields.io/badge/04_INFRASTRUCTURE-059669?style=for-the-badge&logo=docker&logoColor=white"/>
+</p>
+<p><sub>Docker · Cloud · Deployment</sub></p>
+
+<p>
+<img src="https://img.shields.io/badge/05_PROBLEM_SOLVING-EA580C?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</p>
+<p><sub>Research · Design · Implementation</sub></p>
 
 </td>
-
 </tr>
-
-<tr>
-
-<td>
-
-### 🎯 Sonar Rock vs Mine
-
-Classification model that predicts whether sonar signals represent rocks or mines.
-
-</td>
-
-<td>
-
-### 🖼️ CNN Image Classification
-
-Deep Learning image classifier built with TensorFlow and Keras using the CIFAR-10 dataset.
-
-</td>
-
-</tr>
-
 </table>
 
----
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,35:6366F1,70:8B5CF6,100:EC4899" width="90%"/>
+</p>
 
-<h2 align="center">💼 What I Build</h2>
+<h2 align="center">TECHNOLOGY ECOSYSTEM</h2>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1500&color=818CF8&center=true&vCenter=true&width=600&height=30&lines=Tools+I+Use+To+Build+And+Ship+Products"/>
+</p>
 
-<img src="https://img.shields.io/badge/AI%20Applications-00C2FF?style=for-the-badge&logo=openai&logoColor=white"/>
+<h3 align="center">Programming Languages & Frontend</h3>
 
-<img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<p align="center">   <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nextjs,tailwind&theme=dark&perline=9"/> </p>
 
-<img src="https://img.shields.io/badge/Full--Stack%20Development-00C853?style=for-the-badge&logo=react&logoColor=white"/>
+<h3 align="center">Backend & Frameworks</h3>
 
-<img src="https://img.shields.io/badge/REST%20APIs-FF9800?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring&theme=dark&perline=8"/>
+</p>
 
-<img src="https://img.shields.io/badge/Predictive%20Analytics-E91E63?style=for-the-badge"/>
+<h3 align="center">AI, Machine Learning & Data</h3>
 
-<img src="https://img.shields.io/badge/Automation%20Solutions-607D8B?style=for-the-badge"/>
+<p align="center">   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark&perline=8"/> </p>
 
+<p align="center">   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>   <img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge"/>   <img src="https://img.shields.io/badge/RAG-0891B2?style=for-the-badge"/> </p>
+
+<h3 align="center">Database, Cloud & Developer Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,appwrite,firebase,supabase,docker,git,github,linux,vscode,postman&theme=dark&perline=9"/>
+</p>
+
+<h2 align="center">SELECTED PROJECTS</h2>
+
+<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&height=30&lines=From+Concept+To+Implementation;AI+Products+%7C+Full+Stack+Systems+%7C+Real+World+Solutions"/> </p>
+
+<table> <tr> <td width="50%" valign="top">
+
+<h3>01. PrepPilot AI</h3>
+
+<b>AI Mock Interview Platform</b>
+
+<p> An AI-powered interview preparation platform designed to help candidates practice interviews, analyze responses, and improve performance through intelligent feedback. </p>
+
+<p> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi"/> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql"/> <img src="https://img.shields.io/badge/Gemini%20AI-4285F4?style=flat"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker"/> </p>
+
+<a href="https://github.com/pranavm107/ai-mock-interview"> <b>VIEW SOURCE CODE →</b> </a>
+
+</td> <td width="50%" valign="top">
+
+<h3>02. MotherWood Toys</h3>
+
+<b>Premium Digital Commerce Experience</b>
+
+<p> A premium, mobile-first business website concept featuring product discovery, product galleries, WhatsApp shopping, workshop information, and an administrative dashboard. </p>
+
+<p> <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Appwrite-FD366E?style=flat&logo=appwrite"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel"/> </p>
+
+<a href="https://motherwood-toys.vercel.app"><b>LIVE DEMO →</b></a> |
+<a href="https://github.com/pranavm107/motherwood-toys"><b>SOURCE CODE →</b></a>
+
+</td> </tr>
+
+<tr> <td width="50%" valign="top">
+
+<h3>03. HR Policy Assistant</h3>
+
+<b>Retrieval-Augmented Generation Application</b>
+
+<p> An intelligent document-based assistant designed to retrieve relevant information from HR policy documents and generate context-aware responses. </p>
+
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python"/> <img src="https://img.shields.io/badge/RAG-06B6D4?style=flat"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat"/> <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=flat"/> </p>
+
+<a href="https://github.com/pranavm107"><b>EXPLORE REPOSITORIES →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. IntelliFare ML</h3>
+
+<b>Smart Fare Prediction System</b>
+
+<p> A machine learning-based fare prediction application featuring a FastAPI backend, SQLite database, and predictive regression models. </p>
+
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python"/> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite"/> </p>
+
+<a href="https://github.com/pranavm107"><b>EXPLORE REPOSITORIES →</b></a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05. Namma Blood</h3>
+
+<b>Blood Donation Management System</b>
+
+<p> A centralized platform concept focused on connecting blood donors, recipients, and blood banks through digital management workflows. </p>
+
+<p> <img src="https://img.shields.io/badge/Software%20Development-6366F1?style=flat"/> <img src="https://img.shields.io/badge/Database-0F766E?style=flat"/> </p>
+
+<a href="https://github.com/pranavm107"><b>EXPLORE REPOSITORIES →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06. AICapX</h3>
+
+<b>AI & Web3 Platform</b>
+
+<p> An experimental project exploring the intersection of Artificial Intelligence and blockchain-based applications. </p>
+
+<p> <img src="https://img.shields.io/badge/Artificial%20Intelligence-7C3AED?style=flat"/> <img src="https://img.shields.io/badge/Web3-6366F1?style=flat"/> </p>
+
+<a href="https://github.com/pranavm107/aicapx"><b>VIEW SOURCE CODE →</b></a>
+
+</td> </tr> </table>
+
+<h2 align="center">WHAT I BUILD</h2>
+
+<p align="center">   Designing, developing and deploying intelligent software solutions. </p>
+
+<table> <tr> <td width="33%" align="center" valign="top">
+
+<h3>01</h3>
+
+<h3>AI-Powered Applications</h3>
+
+<p> Building intelligent applications that combine modern AI capabilities with real-world use cases. </p>
+
+<p> <sub> Generative AI<br/> LLM Integration<br/> RAG Applications<br/> AI Agents<br/> Intelligent Automation </sub> </p>
+
+</td>
+
+<td width="33%" align="center" valign="top">
+
+<h3>02</h3>
+
+<h3>Full-Stack Products</h3>
+
+<p> Engineering end-to-end digital products with modern frontend, backend and database technologies. </p>
+
+<p> <sub> Web Applications<br/> Backend Systems<br/> REST API Development<br/> Database Integration<br/> Authentication Systems </sub> </p>
+
+</td>
+
+<td width="33%" align="center" valign="top">
+
+<h3>03</h3>
+
+<h3>Production Engineering</h3>
+
+<p>
+Turning software concepts into reliable, deployable applications through practical engineering.
+</p>
+
+<p>
+<sub>
+System Architecture<br/>
+Cloud Deployment<br/>
+Docker & Containerization<br/>
+Third-Party Integrations<br/>
+Performance Optimization
+</sub>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:06B6D4,50:6366F1,100:8B5CF6" width="85%"/>
+</p>
+
+<h2 align="center">CURRENT EXPLORATION</h2>
+
+<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&height=130&lines=Large+Language+Models;Advanced+RAG+Architectures;Agentic+AI+Workflows;Production+AI+Engineering;Scalable+Software+Architecture;Cloud+Infrastructure+%26+Deployment"/> </p>
+
+<h2 align="center">LET'S CONNECT</h2>
+
+<p align="center">   Interested in AI engineering, software development, intelligent products, and building meaningful technology. </p>
+
+<p align="center">   <a href="https://www.pranavagneesh.dev">     <img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>   </a>   <a href="https://linkedin.com/in/pranav-agneesh">     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>   </a>   <a href="mailto:pranavagneeshm@gmail.com">     <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>   </a>   <a href="https://github.com/pranavm107">     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>   </a> </p>
+
+<p align="center">   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/> </p>
+
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,50:4F46E5,100:080B1A&section=footer" width="100%"/> </p>
+
+<h3 align="center">BUILDING INTELLIGENCE. ENGINEERING IMPACT.</h3>
+
+<p align="center">
+  <i>Turning ideas into intelligent products, one project at a time.</i>
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer"/>
+  Thank you for visiting my profile.
 </p>
-
-<h2 align="center">🌟 Areas of Interest</h2>
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,react,nodejs,fastapi,docker,postgres&perline=9"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-blue?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-purple?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/LLMs-green?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/AI%20Agents-orange?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Computer%20Vision-red?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Software%20Architecture-555?style=flat-square"/>
-
-</p>
-
-<h2 align="center">📚 Currently Exploring</h2>
-
-<p align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=2500&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Large+Language+Models;Retrieval-Augmented+Generation;AI+Agents;MLOps;Cloud+Deployment;Production+AI"/>
-
-</p>
-<h2 align="center">⚡ Fun Facts</h2>
-
-<p align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=1200&color=F7B801&center=true&vCenter=true&width=900&lines=I+love+building+AI-powered+products.;Learning+never+stops.;Every+project+is+a+new+challenge.;Turning+ideas+into+software."/>
-
-</p>
-
-# 🎯 Current Focus
-
-- 🚀 Building production-ready AI applications
-- 🤖 Exploring AI Agents and LLM-powered workflows
-- ⚙️ Designing scalable backend systems
-- 🌐 Developing modern full-stack applications
-- 📚 Learning emerging AI technologies and software engineering best practices
-<p align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284068-acc43fd9-4c39-4f66-a96b-3a834e4c98a2.gif" width="100%">
-</p>
-
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/pranav107">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/pranav-agneesh">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:pranavagneeshm@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 *"Building intelligent software that transforms ideas into impactful solutions."*
-
-⭐ **If you like my work, consider starring my repositories.**
-
-</div>
