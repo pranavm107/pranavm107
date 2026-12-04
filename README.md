@@ -1,6 +1,8 @@
 <p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080B1A,30:172554,65:4F46E5,100:06B6D4&text=PRANAV%20AGNEESH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20SOFTWARE%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn&stroke=6366F1&strokeWidth=1" width="100%"/> </p>
 
-<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Building+Intelligent+AI+Applications;Engineering+Real-World+Software+Products;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+Ideas+Into+Working+Products"/> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=true&width=950&height=65&lines=AI+Engineer+%7C+Building+Intelligent+Applications;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Full-Stack+Developer+%7C+Engineering+Digital+Products;Turning+Complex+Problems+Into+Practical+Solutions;Designing.+Building.+Deploying.+Innovating." alt="Professional animated introduction"/>
+</p>
 
 <p align="center">   <a href="https://www.pranavagneesh.dev">     <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>   </a>   <a href="https://github.com/pranavm107">     <img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white"/>   </a>   <a href="https://linkedin.com/in/pranav-agneesh">     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>   </a>   <a href="mailto:pranavagneeshm@gmail.com">     <img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>   </a> </p>
 
